@@ -47,13 +47,3 @@
     -   **Phylogenetic Analysis**: Studying replacement patterns across evolutionary lineages.
 
 * * * * *
-
-#### **Why Analyze Amino Acid Replacements in AAV?**
-
--   **Therapeutic Implications**: AAV vectors are widely used in gene therapy. Understanding natural variation can improve capsid design to enhance vector efficiency, immune evasion, and safety.
--   **Viral Evolution**: Amino acid replacements provide insights into selective pressures acting on AAV populations, revealing the balance between conservation and diversification.
--   **Host Adaptation**: Specific replacements may reflect adaptation to different host species, offering clues about host-virus interactions and zoonotic potential.
-
-By providing a detailed, curated database of amino acid replacements, AAV-Atlas allows researchers to explore the functional and evolutionary landscape of AAVs, facilitating both basic and applied studies.
-
-* * * * *
