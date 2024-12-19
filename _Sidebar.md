@@ -2,7 +2,7 @@
 
 ## Overview & Installation
 
-1. **[Home](https://github.com/giffordlabcvr/AAV-GLUE/wiki)**
+1. **[Home](https://github.com/giffordlabcvr/AAV-Atlas/wiki)**
 2. **[[Background]]**
 3. **[[Requirements]]**
 4. **[[Docker Installation]]**
@@ -11,8 +11,8 @@
 
 ## AAV Core Project
 
-1. **[Overview](https://github.com/giffordlabcvr/AAV-GLUE/wiki/Core-Project-Overview)**
-2. **[Schema Extensions](https://github.com/giffordlabcvr/AAV-GLUE/wiki/Core-Project-Extensions)**
+1. **[Overview](https://github.com/giffordlabcvr/AAV-Atlas/wiki/Core-Project-Overview)**
+2. **[Schema Extensions](https://github.com/giffordlabcvr/AAV-Atlas/wiki/Core-Project-Extensions)**
 3. **[[Core Project Data]]**
 
 * * * * *
