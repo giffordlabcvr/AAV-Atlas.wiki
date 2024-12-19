@@ -1,10 +1,10 @@
 ## Overview
 
-Users and client systems interact with the GLUE database and its bioinformatics functionality via the **[Command Layer](https://github.com/giffordlabcvr/AAV-GLUE/wiki/Interacting-with-Projects)**.
+Users and client systems interact with the GLUE database and its bioinformatics functionality via the **[Command Layer](https://github.com/giffordlabcvr/AAV Atlas/wiki/Interacting-with-Projects)**.
 
-Further GLUE command functionality is available via **[[Modules]]**, which provide built-in functionality customizable for each project. 
+Further GLUE command functionality is available via **[Modules](https://github.com/giffordlabcvr/gluetools/wiki/Modules)**, which provide built-in functionality customizable for each project. 
 
-Users may also create project-specific functionality via the **[Scripting Layer](https://github.com/giffordlabcvr/AAV-GLUE/wiki/Scripting-Layer)**.
+Users may also create project-specific functionality via the **[Scripting Layer](https://github.com/giffordlabcvr/gluetools/wiki/Scripting-Layer)**.
 
 * * * * *
 
