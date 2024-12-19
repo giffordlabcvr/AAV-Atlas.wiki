@@ -12,7 +12,7 @@
 ## AAV Core Project
 
 1. **[Overview](https://github.com/giffordlabcvr/AAV-Atlas/wiki/Core-Project-Overview)**
-2. **[Schema Extensions](https://github.com/giffordlabcvr/AAV-Atlas/wiki/Core-Project-Extensions)**
+2. **[Schema Extensions](https://github.com/giffordlabcvr/AAV-Atlas/wiki/AAV-Atlas-Database-Schema)**
 3. **[[Core Project Data]]**
 
 * * * * *
