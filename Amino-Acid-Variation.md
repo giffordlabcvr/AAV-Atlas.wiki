@@ -1,4 +1,4 @@
-#### **Methodology for Determining Amino Acid Replacements**
+## Methodology for Determining Amino Acid Variation
 
 1.  **Feature Selection**\
     AAV-Atlas focuses on genomic features that encode amino acids. These features are identified based on metadata tags (`CODES_AMINO_ACIDS`) in the AAV-Atlas database. Each feature is associated with:
