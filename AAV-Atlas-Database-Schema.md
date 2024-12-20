@@ -1,12 +1,12 @@
-### Schema Documentation for **AAV-Atlas**
+## Schema Documentation for **AAV-Atlas**
 
 The **AAV-Atlas** schema defines the data structure for managing adeno-associated virus (AAV) sequence information and associated analyses within the GLUE framework. This schema extends the core GLUE schema to include tables and fields tailored to AAV-specific research, supporting rich metadata, custom analyses, and integration of sequence data. Below is a detailed overview of the schema structure.
 
 * * * * *
 
-### Schema Components
+## Schema Components
 
-#### **Custom Tables**
+### **Custom Tables**
 
 The schema introduces two custom tables:
 
@@ -34,9 +34,9 @@ The schema introduces two custom tables:
 
 * * * * *
 
-#### **Extensions to the Core Tables**
+### **Extensions to the Core Tables**
 
-##### **`sequence` Table**
+#### **`sequence` Table**
 
 The core **`sequence`** table is extended with fields capturing metadata and sequence properties:
 
@@ -67,7 +67,7 @@ The core **`sequence`** table is extended with fields capturing metadata and seq
 
 * * * * *
 
-##### **`alignment` Table**
+#### **`alignment` Table**
 
 The **`alignment`** table is extended to include:
 
@@ -76,7 +76,7 @@ The **`alignment`** table is extended to include:
 
 * * * * *
 
-##### **`member_floc_note` Table**
+#### **`member_floc_note` Table**
 
 This table is extended with:
 
@@ -84,7 +84,7 @@ This table is extended with:
 
 * * * * *
 
-#### **Schema Extensions for Replacements**
+### **Schema Extensions for Replacements**
 
 The schema supports relationships and linkages for managing replacements:
 
@@ -95,7 +95,7 @@ The schema supports relationships and linkages for managing replacements:
 
 * * * * *
 
-### Summary of Key Features
+## Summary of Key Features
 
 -   **Custom Tables** for AAV-specific analyses, focusing on amino acid replacements.
 -   **Extended Metadata** fields in the sequence table for detailed annotation of sequences.
