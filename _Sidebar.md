@@ -13,7 +13,6 @@
 
 1. **[[AAV-Atlas-Overview]]**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/AAV-Atlas/wiki/AAV-Atlas-Database-Schema)**
-3. **[[Core Project Data]]**
 
 * * * * *
 
