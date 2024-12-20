@@ -1,4 +1,4 @@
-**AAV-Atlas** is a cutting-edge bioinformatics resource built on the GLUE platform, tailored for genomic analysis of **adeno-associated viruses (AAVs)**. The project addresses the growing need for a robust, standardized framework to manage, analyze, and share AAV sequence data in light of their critical role in gene therapy development. AAV-Atlas combines genomic data integration, rich metadata annotation, and advanced analysis capabilities, making it a cornerstone resource for both research and clinical applications.
+**AAV-Atlas** is a cutting-edge bioinformatics resource built on the GLUE platform, tailored for genomic analysis of **adeno-associated viruses (AAVs)**. The project addresses the growing need for a robust, standardized framework to manage, analyze, and share AAV sequence data in light of their critical role in gene therapy development. AAV-Atlas combines genomic data integration, rich metadata annotation, and advanced analysis capabilities.
 
 * * * * *
 
