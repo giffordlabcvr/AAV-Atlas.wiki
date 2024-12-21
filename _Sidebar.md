@@ -1,13 +1,17 @@
 # AAV Atlas
 
-## Overview & Installation
+## Overview
 
 1. **[Home](https://github.com/giffordlabcvr/AAV-Atlas/wiki)**
 2. **[[Background]]**
-3. **[[Requirements]]**
-4. **[[Docker Installation]]**
-4. **[[Native Installation]]**
-6. **[[Usage Overview]]**
+3. **[[What can AAV Atlas be used for?]]**
+
+## Installation & Usage
+
+1. **[[Requirements]]**
+2. **[[Docker Installation]]**
+3. **[[Native Installation]]**
+4. **[[Usage Overview]]**
 
 ## AAV Core Project
 
