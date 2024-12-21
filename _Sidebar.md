@@ -13,7 +13,7 @@
 3. **[[Native Installation]]**
 4. **[[Usage Overview]]**
 
-## AAV Core Project
+## Project Documentation
 
 1. **[[AAV Atlas Overview]]**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/AAV-Atlas/wiki/AAV-Atlas-Database-Schema)**
