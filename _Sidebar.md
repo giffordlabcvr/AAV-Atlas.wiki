@@ -4,7 +4,7 @@
 
 1. **[Home](https://github.com/giffordlabcvr/AAV-Atlas/wiki)**
 2. **[[Background]]**
-3. **[[What can AAV Atlas be used for?]]**
+3. **[[Utilising AAV Atlas]]**
 
 ## Installation & Usage
 
