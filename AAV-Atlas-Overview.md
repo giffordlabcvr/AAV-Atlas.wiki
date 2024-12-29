@@ -97,9 +97,3 @@ Biotech organizations can leverage AAV-Atlas for:
 -   Data sharing within consortia and regulatory compliance.
 
 * * * * *
-
-### A Flexible and Future-Ready Platform
-
-AAV-Atlas exemplifies the power of the GLUE framework in creating modular, extensible, and reproducible genomic resources. With its comprehensive datasets, integrated analyses, and practical applications, AAV-Atlas stands as a vital tool for advancing AAV research, therapeutic development, and regulatory science.
-
-* * * * *
