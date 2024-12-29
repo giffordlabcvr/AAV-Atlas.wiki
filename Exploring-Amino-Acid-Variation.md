@@ -1,6 +1,3 @@
-Exploring Amino Acid Variation in AAV-Atlas
-===========================================
-
 Overview
 --------
 
