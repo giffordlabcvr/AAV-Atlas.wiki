@@ -16,7 +16,7 @@
 ## Usage
 
 1. **[[Usage Overview]]**
-2. **[[Utilising AAV Atlas]]**
+2. **[[Exploring Amino Acid Variation]]**
 
 
 * * * * *
