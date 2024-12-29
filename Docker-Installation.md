@@ -1,6 +1,8 @@
 How Docker-Based GLUE Works
 ---------------------------
 
+AAV Atlas is built using GLUE. 
+
 GLUE is packaged into two Docker images:
 
 -   **[`cvrbioinformatics/gluetools-mysql`](https://hub.docker.com/repository/docker/cvrbioinformatics/gluetools-mysql/general)**: This image provides the MySQL database that GLUE uses along with scripts for managing it. A container based on this image runs in the background as a daemon, providing persistent database storage.
