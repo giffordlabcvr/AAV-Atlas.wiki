@@ -4,19 +4,20 @@
 
 1. **[Home](https://github.com/giffordlabcvr/AAV-Atlas/wiki)**
 2. **[[Background]]**
-3. **[[Utilising AAV Atlas]]**
+3. **[[Requirements]]**
+4. **[[Docker Installation]]**
+5. **[[Native Installation]]**
 
-## Installation & Usage
-
-1. **[[Requirements]]**
-2. **[[Docker Installation]]**
-3. **[[Native Installation]]**
-4. **[[Usage Overview]]**
-
-## Project Documentation
+## Project Data & Structure
 
 1. **[[AAV Atlas Overview]]**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/AAV-Atlas/wiki/AAV-Atlas-Database-Schema)**
+
+## Usage
+
+1. **[[Usage Overview]]**
+2. **[[Utilising AAV Atlas]]**
+
 
 * * * * *
 
