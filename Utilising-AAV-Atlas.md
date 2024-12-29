@@ -14,8 +14,7 @@ Identifying Amino Acid Replacements
 To begin exploring AA-level genetic variation, the following command lists observed AA replacements along with their counts:
 
 ```
-Mode path: /project/aav
-GLUE> list custom-table-row aav_replacement id reference_aa codon_label replacement_aa num_seqs
+list custom-table-row aav_replacement id reference_aa codon_label replacement_aa num_seqs
 ```
 
 ### Command Breakdown:
