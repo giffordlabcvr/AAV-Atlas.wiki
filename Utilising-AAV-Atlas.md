@@ -35,8 +35,28 @@ GLUE> list custom-table-row aav_replacement id reference_aa codon_label replacem
 ### Example Output:
 
 ```
-| REF_AAV10:AAP:*:205:L | * | 205 | L | 213 |
-| REF_AAV10:AAP:S:85:Y  | S | 85  | Y | 213 |
+Mode path: /project/aav
+GLUE> list custom-table-row aav_replacement id reference_aa codon_label replacement_aa num_seqs
++=================================+==============+=============+================+==========+
+|               id                | reference_aa | codon_label | replacement_aa | num_seqs |
++=================================+==============+=============+================+==========+
+| REF_AAV10:PLA2:A:24:E           | A            | 24          | E              | 1        |
+| REF_AAV10:PLA2:P:5:L            | P            | 5           | L              | 35       |
+| REF_AAV10:Rep40:D:205:G         | D            | 205         | G              | 17       |
+| REF_AAV10:Rep40:F:348:L         | F            | 348         | L              | 17       |
+| REF_AAV10:Rep40:R:409:W         | R            | 409         | W              | 1        |
+| REF_AAV10:Rep40:T:257:A         | T            | 257         | A              | 34       |
+| REF_AAV10:Rep52:D:205:G         | D            | 205         | G              | 17       |
+| REF_AAV10:Rep52:F:348:L         | F            | 348         | L              | 17       |
+| REF_AAV10:Rep52:T:257:A         | T            | 257         | A              | 34       |
+| REF_AAV10:Rep68:D:429:G         | D            | 429         | G              | 17       |
+| REF_AAV10:Rep68:T:481:A         | T            | 481         | A              | 34       |
+| REF_AAV10:Rep78:D:429:G         | D            | 429         | G              | 17       |
+| REF_AAV10:Rep78:F:572:L         | F            | 572         | L              | 17       |
+| REF_AAV10:Rep78:T:481:A         | T            | 481         | A              | 34       |
+| REF_AAV10:VP1:A:589:T           | A            | 589         | T              | 196      |
+| REF_AAV10:VP1:A:67:E            | A            | 67          | E              | 1        |
+| REF_AAV10:VP1:D:24:A            | D            | 24          | A              | 1        |
 ```
 
 In this example:
