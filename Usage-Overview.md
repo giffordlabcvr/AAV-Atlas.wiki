@@ -14,7 +14,7 @@ The core set of GLUE commands supports operations such as:
 
 -   Adding, deleting, or modifying objects in the database
 -   Querying the database using a flexible query language
--   Calculating frequencies of amino acid residues within specific sequences
+-   Calculating frequencies of amino acid residues among subsets of sequences
 -   Scanning sequences for specific nucleotide or amino acid patterns
 
 * * * * *
