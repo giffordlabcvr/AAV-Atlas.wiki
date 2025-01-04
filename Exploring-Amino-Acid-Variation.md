@@ -57,9 +57,9 @@ GLUE> list custom-table-row aav_replacement id reference_aa codon_label replacem
 
 In this example:
 
--   At codon 205 in the Rep68 protein of AAV10, 17 sequences show a replacement of the reference amino acid (D) with glycine (G).
+-   At codon 205 in the Rep68 protein of AAV-10, 17 sequences show a replacement of the reference amino acid (D) with glycine (G).
 
--   At codon 589 in the VP1 (capsid) protein, 196 sequences show alanine (A) replaced by threonine (T).
+-   At codon 589 in the VP1 (capsid) protein of AAV-10, 196 sequences show alanine (A) replaced by threonine (T).
 
 Calculating Amino Acid Frequencies
 ----------------------------------
