@@ -24,7 +24,7 @@ AAV-Atlas provides a command line interface (CLI) and can be installed locally, 
 
 - **Automated Genotyping**: Includes functionality for assigning AAV sequences to groups and subgroups using maximum likelihood clade assignment (MLCA).
 
-- **Variant Mapping** Maps amino acid substitutions across all published AAV sequences, facilitating comparative analysis.
+- **Variant Mapping**: Maps amino acid substitutions across all published AAV sequences, facilitating comparative analysis.
 
 
 * * * * *
