@@ -16,9 +16,9 @@
 ## Usage
 
 1. **[[Usage Overview]]**
-1. **[[Browsing the AAV Atlas]]**
-2. **[[Exploring Amino Acid Variation]]**
-
+2. **[[Browsing the AAV Atlas]]**
+3. **[[Exploring Amino Acid Variation]]**
+4. **[[Maximum Likelihood Clade Assignment (MLCA)]]**
 
 * * * * *
 
