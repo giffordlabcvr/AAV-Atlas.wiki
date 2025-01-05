@@ -79,7 +79,6 @@ list sequence sequenceID species serotype collection_year isolate -s -isolate
 | MN765180   | Primate1     | -        | 2015            | SAfia-839D                           |
 | MN765184   | Primate1     | -        | 2015            | SAfia-646D                           |
 +============+==============+==========+=================+======================================+
-
 ```
 
 ### Filtering and Sorting by Patent Source (VOYAGER)
