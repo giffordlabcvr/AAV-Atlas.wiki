@@ -18,7 +18,7 @@
 1. **[[Usage Overview]]**
 2. **[[Browsing the AAV Atlas]]**
 3. **[[Exploring Amino Acid Variation]]**
-4. **[[Maximum Likelihood Clade Assignment (MLCA)]]**
+4. **[Genotyping AAV Sequences](https://github.com/giffordlabcvr/AAV-Atlas/wiki/Maximum-Likelihood-Clade-Assignment-(MLCA))**
 
 * * * * *
 
