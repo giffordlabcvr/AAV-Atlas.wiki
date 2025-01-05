@@ -59,6 +59,6 @@ The integration of MLCA into AAV-Atlas provides a scalable and efficient tool fo
 
 -   High accuracy in species and serotype identification.
 -   Computational efficiency, minimizing the need for repeated full phylogenetic tree construction.
--   Applicability to large-scale sequence datasets, facilitating comprehensive genomic epidemiology studies and gene therapy research.
+-   Applicability to large-scale sequence datasets.
 
 * * * * *
