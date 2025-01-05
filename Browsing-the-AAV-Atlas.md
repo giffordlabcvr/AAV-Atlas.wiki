@@ -57,10 +57,29 @@ variation_present
 
 You can modify the `list sequence` command to include any combination of these fields to tailor the output to your needs.
 
-### Example (Including Collection Year and Country)
+### Example (Including Collection Year and Isolate ID)
+
+Here the `-s` option is used to sort the results by isolate (in reverse order).
 
 ```
-list sequence sequenceID species serotype collection_year country
+list sequence sequenceID species serotype collection_year isolate -s -isolate
+```
+
+#### Example Output
+
+```
++============+==============+==========+=================+======================================+
+| sequenceID |   species    | serotype | collection_year |               isolate                |
++============+==============+==========+=================+======================================+
+| OQ130187   | Primate1     | -        | 2019            | UNMC-p-AAV2-HAdVC108v                |
+| MW334987   | Primate1     | -        | 2015            | tk06-par-02                          |
+| MW334988   | Primate1     | -        | 2015            | tk06-par-01                          |
+| MW334986   | Mammalian1   | CAAV     | 2015            | tk01-par-02                          |
+| MN765179   | Primate1     | -        | 2015            | SAfia-849D                           |
+| MN765180   | Primate1     | -        | 2015            | SAfia-839D                           |
+| MN765184   | Primate1     | -        | 2015            | SAfia-646D                           |
++============+==============+==========+=================+======================================+
+
 ```
 
 ### Filtering and Sorting by Patent Source (VOYAGER)
