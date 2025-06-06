@@ -60,11 +60,17 @@ Run the test suite:
 consel RAxML_perSiteLLs
 ```
 
+Extract p-values:
 
 ```
-
+catpv RAxML_perSiteLLs
 ```
 
+You may also inspect confidence intervals with:
+
+```
+catci RAxML_perSiteLLs
+```
 
 ### **4\. Interpreting Results**
 
