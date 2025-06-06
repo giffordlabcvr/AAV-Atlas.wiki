@@ -1,3 +1,35 @@
+## **Assessing Phylogenetic Incongruence Using the SH Test (RAxML + CONSEL)**
+
+This section explains how to test for **phylogenetic incongruence** between trees inferred from different partitions of the AAV genome (*cap* and *rep*) using the **Shimodaira-Hasegawa (SH) test**, as implemented in the CONSEL package. It also provides step-by-step instructions for reproducing the analysis.
+
+* * * * *
+
+### **1\. Context and Rationale**
+
+In evolutionary analyses of AAV genomes, incongruence between phylogenies inferred from different genomic regions can indicate **recombination**, **distinct selective pressures**, or **different evolutionary origins**. This analysis compares trees inferred from two functionally distinct genes:
+
+-   The **rep** gene, encoding replication-related proteins.
+
+-   The **cap** gene, encoding the capsid.
+
+To determine whether the topologies inferred from these partitions are **statistically incompatible**, we apply the **Shimodaira-Hasegawa (SH) test**, which evaluates whether observed differences in tree likelihoods are significant under a shared alignment.
+
+* * * * *
+
+
+
+```
+```
+
+```
+
+```
+
+
+```
+
+```
+
 ## Running CONSEL
 
 The **Shimodaira-Hasegawa (SH) test**, as implemented in **CONSEL**, **does not directly incorporate bootstrap values**. Instead, it focuses on **comparing the likelihoods** of different phylogenetic trees given the sequence data.
