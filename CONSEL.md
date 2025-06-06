@@ -72,7 +72,9 @@ A typical output looks like:
 
 
 ```
-
+# rank item    obs     au     np |     bp     pp     kh     sh    wkh    wsh |
+#    1    2 -352.6  0.994  0.992 |  0.991  1.000  0.988  0.988  0.988  0.988 |
+#    2    1  352.6  0.006  0.008 |  0.009 7e-154  0.012  0.012  0.012  0.012 |
 ```
 
 ## Running CONSEL
