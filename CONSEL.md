@@ -84,7 +84,7 @@ For the SH test (and the other tests that CONSEL performs), you need to provide 
     CONSEL comes with a utility called **makermt**. You use this program to convert your plain-text likelihood matrix into a binary format (often called an "RMT" file) that the main **consel** program can read. For example, if your likelihood file is named `infile`, you would run:
 
 ```
-
+makermt infile
 ```
 
 -   This creates a binary file (usually named something like `infile.rmt`).
@@ -93,8 +93,25 @@ For the SH test (and the other tests that CONSEL performs), you need to provide 
     Finally, you run the **consel** executable on the binary file to perform the SH test (along with the AU, KH, and other tests). For example:
 
 ```
-
+consel infile
 ```
+1.  The output will include p-values for each test. A low p-value (commonly < 0.05) for a given tree indicates that the tree is significantly worse than the best one, suggesting incongruence between the trees.
+
+### Summary
+
+To run the SH test for incongruence between two trees using CONSEL, you must supply:
+
+-   A matrix file of per-site log-likelihoods for both trees.
+
+-   Use **makermt** to process this file into the format CONSEL requires.
+
+-   Run **consel** on the processed file to obtain p-values, including the SH test statistic.
+
+This workflow lets you assess whether the differences in the likelihoods between your two trees are statistically significant.
+
+## Using RAXML 
+
+RAxML can produce the per-site log-likelihood values needed for CONSEL. In RAxML, you typically use the -f g option to calculate these values for a set of candidate trees given your alignment. For example, you might run a command like:
 
 ```
 
