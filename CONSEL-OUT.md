@@ -36,6 +36,8 @@ The **Shimodaira-Hasegawa (SH) test**, as implemented in **CONSEL**, **does not 
 
 [On GitHub](https://github.com/shimo-lab/consel)
 
+[Shimodaira Lab](https://stat.sys.i.kyoto-u.ac.jp/prog/consel/)
+
 
 2.  **Generate site-wise log-likelihoods** from your phylogenetic trees:
 
