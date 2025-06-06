@@ -36,8 +36,6 @@ The SH test requires **per-site log-likelihoods** for each candidate tree, compu
 
 Use the LG substitution model with gamma rate variation:
 
-* * * * *
-
 ```
 raxmlHPC -f g -s aav-hs-concat.phy -z candidate_trees.tre -m PROTGAMMALG -n siteLogLi
 ```
@@ -71,6 +69,8 @@ You may also inspect confidence intervals with:
 ```
 catci RAxML_perSiteLLs
 ```
+
+* * * * *
 
 ### **4\. Interpreting Results**
 
