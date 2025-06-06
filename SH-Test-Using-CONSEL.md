@@ -1,6 +1,12 @@
 ## **Assessing Phylogenetic Incongruence Using the SH Test (RAxML + CONSEL)**
 
-This section explains how to test for **phylogenetic incongruence** between trees inferred from different partitions of the AAV genome (*cap* and *rep*) using the **Shimodaira-Hasegawa (SH) test**, as implemented in the CONSEL package. It also provides step-by-step instructions for reproducing the analysis.
+This section explains how to test for **phylogenetic incongruence** between trees inferred from different partitions of the AAV genome (*cap* and *rep*) using the **Shimodaira-Hasegawa (SH) test**, as implemented in the CONSEL package, available here:
+
+[GitHub](https://github.com/shimo-lab/consel)
+
+[Shimodaira Lab](https://stat.sys.i.kyoto-u.ac.jp/prog/consel/)
+
+It also provides step-by-step instructions for reproducing the analysis.
 
 * * * * *
 
