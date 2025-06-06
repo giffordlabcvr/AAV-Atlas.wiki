@@ -62,3 +62,44 @@ Summarise results
 ```
 catpv SH_test_output
 ```
+
+* * * * * 
+
+
+For the SH test (and the other tests that CONSEL performs), you need to provide a file that contains the per-site log‐likelihood values for each candidate tree. In other words, you need a matrix where:
+
+-   **Rows:** Represent the individual sites (e.g., nucleotide or amino acid positions) from your alignment.
+
+-   **Columns:** Represent the different trees (or hypotheses) you want to compare---in your case, two trees.
+
+### Typical Workflow
+
+1.  **Generate Site Log-Likelihoods:**\
+    First, you use another phylogenetic software package (such as PAUP*, PhyML, TREE-PUZZLE, or PAML) to calculate the log-likelihood of each site in your alignment under each candidate tree. This step produces a table of numbers where each cell is the likelihood of a given site for a particular tree.
+
+2.  **Format the Input File:**\
+    The resulting file should be formatted so that each row corresponds to a site and each column to a tree's log-likelihood. CONSEL expects a specific format that its helper programs can process.
+
+3.  **Convert with makermt:**\
+    CONSEL comes with a utility called **makermt**. You use this program to convert your plain-text likelihood matrix into a binary format (often called an "RMT" file) that the main **consel** program can read. For example, if your likelihood file is named `infile`, you would run:
+
+```
+
+```
+
+-   This creates a binary file (usually named something like `infile.rmt`).
+
+    -   **Run consel:**\
+    Finally, you run the **consel** executable on the binary file to perform the SH test (along with the AU, KH, and other tests). For example:
+
+```
+
+```
+
+```
+
+```
+
+```
+
+```
