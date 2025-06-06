@@ -16,14 +16,57 @@ To determine whether the topologies inferred from these partitions are **statist
 
 * * * * *
 
+### **2\. Workflow Overview**
+
+The SH test requires **per-site log-likelihoods** for each candidate tree, computed on the **same alignment**. Here, we concatenate the high-confidence columns from the *rep* and *cap* partitions into a unified alignment and compute per-site likelihoods for the two competing topologies (the *rep*-based tree and the *cap*-based tree).
+
+* * * * *
+
+### **3\. Step-by-Step Protocol**
+
+#### **Step 1: Prepare Input Files**
+
+-   **Alignment**: Concatenate the final filtered *rep* and *cap* alignments into a single PHYLIP-format file, e.g. `aav-hs-concat.phy`.
+
+    -   Missing regions (e.g., cap columns in the rep alignment) should be represented with `-` gaps.
+
+-   **Trees**: Create a multi-tree Newick file `candidate_trees.tre` with both topologies (one per line).
+
+#### **Step 2: Compute Per-Site Log-Likelihoods Using RAxML**
+
+Use the LG substitution model with gamma rate variation:
+
+* * * * *
+
+```
+raxmlHPC -f g -s aav-hs-concat.phy -z candidate_trees.tre -m PROTGAMMALG -n siteLogLi
+```
+
+This produces:
+
+-   `RAxML_perSiteLLs.siteLogLi`: per-site log-likelihoods in Tree-Puzzle format.
+
+#### **Step 3: Run CONSEL to Perform SH and AU Tests**
+
+**Convert** the likelihoods to CONSEL's internal format:
+
+```
+makermt RAxML_perSiteLLs.siteLogLi
+```
+
+Run the test suite:
+
+```
+consel RAxML_perSiteLLs
+```
 
 
 ```
-```
 
 ```
 
-```
+
+
 
 
 ```
