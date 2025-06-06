@@ -83,6 +83,32 @@ A typical output looks like:
 #    2    1  352.6  0.006  0.008 |  0.009 7e-154  0.012  0.012  0.012  0.012 |
 ```
 
+Here:
+
+-   **Tree 2** is strongly supported (AU = 0.994), while
+
+-   **Tree 1** is significantly rejected (AU = 0.006, SH = 0.012).
+
+This indicates **strong phylogenetic incongruence**: the alignment fits one topology **significantly better** than the other.
+
+* * * * *
+
+### **5\. Notes and Recommendations**
+
+-   The SH and AU tests are only valid if **all trees are evaluated on the same alignment**.
+
+-   Using filtered partitions (with low-homology regions removed) improves accuracy.
+
+-   The AU test is considered **more reliable** than SH when comparing >2 trees, but in this two-tree case, they generally agree.
+
+* * * * *
+
+
+
+
+* * * * *
+
+
 ## Running CONSEL
 
 The **Shimodaira-Hasegawa (SH) test**, as implemented in **CONSEL**, **does not directly incorporate bootstrap values**. Instead, it focuses on **comparing the likelihoods** of different phylogenetic trees given the sequence data.
