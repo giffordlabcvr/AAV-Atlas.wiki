@@ -16,9 +16,26 @@ First obtain the program:
 raxmlHPC-PTHREADS -f G -m GTRGAMMA -s alignment.fasta -t best_tree.tre -z alternative_trees.tre -n SH_test_output
 ```
 
-    -   The `-f G` option computes site-wise log-likelihoods for the provided trees.
+> The `-f G` option computes site-wise log-likelihoods for the provided trees.
 
-1.  **Prepare input for CONSEL**:
+2.  **Prepare input for CONSEL**:
 
     -   Convert **RAxML** output to CONSEL-compatible format using **`makermt`**:
 
+```
+makermt --puzzle SH_test_output
+```
+
+3.  **Run CONSEL**:
+
+Estimate p-values:
+
+```
+consel SH_test_output
+```
+
+Summarise results
+
+```
+catpv SH_test_output
+```
