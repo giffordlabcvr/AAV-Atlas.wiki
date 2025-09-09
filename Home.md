@@ -26,7 +26,6 @@ AAV-Atlas provides a command line interface (CLI) and can be installed locally, 
 
 - **Variant Mapping**: Maps amino acid substitutions across all published AAV sequences, facilitating comparative analysis.
 
-
 * * * * *
 
 
